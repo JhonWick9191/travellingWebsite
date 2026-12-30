@@ -5,31 +5,36 @@ export default function OurCompany() {
     <section id="our-company" className="company-section">
       <div className="company-container">
         <div className="company-content">
-          <span className="company-subheading">Why Choose Us</span>
-          <h2 className="company-heading">About Our Company</h2>
+          <span className="company-subheading">Complete Travel Solutions</span>
+          <h2 className="company-heading">
+            Your Trusted Partner for Every Journey
+          </h2>
           <p className="company-text">
             With over <strong>10+ years of experience</strong> in the aviation
             and travel industry, Flying India is committed to delivering reliable,
-            transparent, and world-class services. From flight bookings, private
-            charter assistance, and aviation consultancy to curated domestic and
-            international tour packages, we handle every journey with precision.
+            transparent, and world-class services. From domestic and international
+            flight bookings, private charter assistance, airport concierge, and
+            aviation consultancy to customized holiday and corporate tour packages,
+            we handle every journey with precision and care.
           </p>
           <p className="company-text">
-            What makes us genuine and trusted by 800+ happy customers is our
-            customer-first approach, honest pricing with zero hidden charges,
-            and 24/7 dedicated support across our 5+ branches in India.
+            Having successfully completed <strong>600+ tour and travel bookings</strong>,
+            our team of <strong>100+ skilled aviation and travel professionals</strong>{' '}
+            ensures seamless coordination from takeoff to touchdown. Whether it
+            is a family vacation, a business trip, or specialized aviation
+            support, we tailor every detail to match your exact requirements.
           </p>
-          <a href="#contact" className="company-btn">
-            Know More
-          </a>
-        </div>
-
-        <div className="company-image-wrap">
-          <img
-            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe2A8uTgTSwEpDhjS80UfVDbdDoBmsydt1LQqrtjMZdQ&s=10"
-            alt="About Flying India Aviation Services"
-            className="company-image"
-          />
+          <p className="company-text">
+            What makes us genuine and trusted by <strong>800+ happy customers</strong>{' '}
+            is our customer-first approach, honest pricing with zero hidden
+            charges, verified travel partners, and 24/7 dedicated assistance
+            across our <strong>5+ branches in India</strong>.
+          </p>
+          <div className="company-btn-wrap">
+            <a href="#contact" className="company-btn">
+              Know More
+            </a>
+          </div>
         </div>
       </div>
     </section>
