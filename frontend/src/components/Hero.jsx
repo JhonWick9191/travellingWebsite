@@ -49,6 +49,14 @@ export default function Hero() {
 
   return (
     <section id="home" className="hero-banner">
+      <video
+        className="hero-bg-video"
+        src="https://www.pexels.com/download/video/16058046/"
+        autoPlay
+        loop
+        muted
+        playsInline
+      />
       <div className="hero-overlay">
         <div className="flight-search-container">
           {/* Top Bar: Trip Type Tabs + Search Lowest Price */}

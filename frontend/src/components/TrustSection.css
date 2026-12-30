@@ -1,0 +1,146 @@
+.trust-section {
+  width: 100%;
+  background: #f9fafb;
+  padding: 72px 5%;
+  font-family: 'Poppins', sans-serif;
+}
+
+.trust-container {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.trust-header {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.trust-subheading {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #6F051F;
+  margin-bottom: 8px;
+}
+
+.trust-heading {
+  margin: 0;
+  font-size: clamp(26px, 3.2vw, 36px);
+  font-weight: 700;
+  color: #111827;
+  line-height: 1.25;
+}
+
+.trust-slider-card {
+  position: relative;
+  width: 100%;
+  background-color: #111827;
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 40px 68px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  transition: background-image 0.4s ease;
+}
+
+.trust-content {
+  width: 100%;
+  text-align: left;
+}
+
+.trust-slide-heading {
+  margin: 0 0 16px;
+  font-size: clamp(20px, 2.2vw, 26px);
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.35;
+  text-align: center;
+}
+
+.trust-slide-text {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.94);
+  line-height: 1.8;
+}
+
+.trust-arrow-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #111827;
+  border: 1px solid #e5e7eb;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: opacity 0.15s ease;
+}
+
+.trust-arrow-btn:hover {
+  opacity: 0.85;
+}
+
+.trust-arrow-left {
+  left: 16px;
+}
+
+.trust-arrow-right {
+  right: 16px;
+}
+
+.trust-dots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.trust-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: none;
+  background: #d1d5db;
+  cursor: pointer;
+  padding: 0;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.trust-dot.active {
+  background: #6F051F;
+  transform: scale(1.25);
+}
+
+@media (max-width: 768px) {
+  .trust-slider-card {
+    padding: 32px 52px;
+  }
+
+  .trust-arrow-btn {
+    width: 34px;
+    height: 34px;
+    font-size: 15px;
+  }
+
+  .trust-arrow-left {
+    left: 10px;
+  }
+
+  .trust-arrow-right {
+    right: 10px;
+  }
+}

@@ -30,6 +30,19 @@ export default function OurCompany() {
             charges, verified travel partners, and 24/7 dedicated assistance
             across our <strong>5+ branches in India</strong>.
           </p>
+          <div className="company-links">
+            <a href="#about-us" className="company-link">
+              About Us
+            </a>
+            <span className="company-link-sep">•</span>
+            <a href="#caution" className="company-link">
+              Caution
+            </a>
+            <span className="company-link-sep">•</span>
+            <a href="#contact" className="company-link">
+              Contact Us
+            </a>
+          </div>
           <div className="company-btn-wrap">
             <a href="#contact" className="company-btn">
               Know More

@@ -4,6 +4,9 @@ import Services from './components/Services'
 import AboutSection from './components/AboutSection'
 import Milestones from './components/Milestones'
 import OurCompany from './components/OurCompany'
+import OurPackages from './components/OurPackages'
+import OurHotels from './components/OurHotels'
+import HolidayPackages from './components/HolidayPackages'
 
 function App() {
   return (
@@ -12,6 +15,9 @@ function App() {
       <Hero />
       <Services />
       <AboutSection />
+      {/* <OurPackages /> */}
+      {/* <OurHotels /> */}
+      {/* <HolidayPackages /> */}
       <Milestones />
       <OurCompany />
     </>

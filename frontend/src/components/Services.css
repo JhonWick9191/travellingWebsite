@@ -1,6 +1,6 @@
 .services-section {
   width: 90%;
-  margin: 36px auto;
+  margin: 64px auto;
   font-family: 'Poppins', sans-serif;
 }
 
@@ -12,6 +12,7 @@
   letter-spacing: 0.8px;
   color: #6F051F;
   margin-bottom: 6px;
+  text-align: center;
 }
 
 .services-heading {
@@ -19,7 +20,7 @@
   font-size: 32px;
   font-weight: 800;
   color: #111827;
-  text-align: left;
+  text-align: center;
 }
 
 .services-grid {
