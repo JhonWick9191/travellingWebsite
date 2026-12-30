@@ -1,13 +1,15 @@
 .about-section {
   width: 100%;
   margin: 40px 0 0;
+  font-family: 'Poppins', sans-serif;
 }
 
 .about-poster {
   width: 100%;
   min-height: 460px;
   padding: 60px 5%;
-  background-image: url('https://asianair.in/assets/images/home/home-hero-ban-1.png');
+  background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+    url('https://asianair.in/assets/images/home/home-hero-ban-1.png');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -22,8 +24,8 @@
 
 .about-company {
   display: inline-block;
-  font-size: 14px;
-  font-weight: 600;
+  font-size: 15px;
+  font-weight: 700;
   color: #ffffff;
   letter-spacing: 0.5px;
   text-transform: uppercase;
@@ -32,7 +34,7 @@
 
 .about-heading {
   margin: 0 0 14px;
-  font-size: clamp(24px, 3.5vw, 34px);
+  font-size: clamp(32px, 4.5vw, 48px);
   font-weight: 800;
   color: #ffffff;
   line-height: 1.2;
@@ -40,7 +42,7 @@
 
 .about-para {
   margin: 0 0 24px;
-  font-size: 15px;
+  font-size: 18px;
   font-weight: 400;
   color: #ffffff;
   line-height: 1.6;
@@ -59,7 +61,7 @@
   font-size: 14.5px;
   font-weight: 500;
   text-decoration: none;
-  border-radius: 0;
+  border-radius: 6px;
   cursor: pointer;
   transition: opacity 0.15s ease;
 }
@@ -69,9 +71,9 @@
 }
 
 .about-btn-primary {
-  background: #5C4033;
+  background: #6F051F;
   color: #ffffff;
-  border: 1px solid #5C4033;
+  border: 1px solid #6F051F;
 }
 
 .about-btn-outline {

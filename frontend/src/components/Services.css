@@ -1,6 +1,17 @@
 .services-section {
   width: 90%;
   margin: 36px auto;
+  font-family: 'Poppins', sans-serif;
+}
+
+.services-subheading {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #6F051F;
+  margin-bottom: 6px;
 }
 
 .services-heading {

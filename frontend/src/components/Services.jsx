@@ -26,7 +26,8 @@ const SERVICES = [
 export default function Services() {
   return (
     <section id="services" className="services-section">
-      <h2 className="services-heading">Our Services</h2>
+      <span className="services-subheading">Our Services</span>
+      <h2 className="services-heading">What we provides</h2>
       <div className="services-grid">
         {SERVICES.map((service) => (
           <div
